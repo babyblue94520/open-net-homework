@@ -1,9 +1,49 @@
+host: localhost
+
+logging:
+  config: classpath:logback-text.xml
+  file:
+    path: temp/logs
+    name: ${spring.application.name}
+  level:
+    com.example.demo: DEBUG
+
+server:
+  port: 8080
+
 spring:
+  cache:
+    type: redis
   application:
-    name: demo
-
-# define mysql properties here
-
-# define redis properties here
-
-# define rocketmq properties here
+    name: user-points-service
+  profiles:
+    include:
+      - datasource
+      - redis
+      - mq
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+  data:
+    redis:
+      repositories:
+        enabled: false
+springdoc:
+  version: "@project.version@"
+  api-docs:
+    enabled: true
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: true
+    use-root-path: false
+    tagsSorter: alpha
+    operations-sorter: alpha
+    doc-expansion: false
+    default-models-expand-depth: 0
+  cache:
+    disabled: false
+  pre-loading-enabled: false
+  writer-with-order-by-keys: false
+  disable-i18n: true
+  show-actuator: true

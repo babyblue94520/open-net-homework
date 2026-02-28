@@ -1,0 +1,8 @@
+rocketmq:
+  name-server: ${host}:9876
+  producer:
+    group: user-points-group
+    send-message-timeout: 30000
+
+nats:
+  server: nats://${host}:4222

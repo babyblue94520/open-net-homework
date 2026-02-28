@@ -1,0 +1,1815 @@
+{
+	"info": {
+		"_postman_id": "f0de6ecc-6429-48b7-9333-3fa974610fcd",
+		"name": "User Point Service",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45915373"
+	},
+	"item": [
+		{
+			"name": "user/points",
+			"item": [
+				{
+					"name": "{userId}",
+					"item": [
+						{
+							"name": "get",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "*/*"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/user/points/:userId",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"points",
+										":userId"
+									],
+									"variable": [
+										{
+											"key": "userId",
+											"value": "user_0",
+											"description": "(Required) "
+										}
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "OK",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/user/points/:userId",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"user",
+												"points",
+												":userId"
+											],
+											"variable": [
+												{
+													"key": "userId",
+													"value": "ad minim",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "*/*"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"data\": {\n    \"userId\": \"deserunt tempor exercitation occaecat\",\n    \"amount\": -79905161,\n    \"createdAt\": 50162555,\n    \"updatedAt\": 48809242\n  }\n}"
+								},
+								{
+									"name": "Bad Request",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/user/points/:userId",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"user",
+												"points",
+												":userId"
+											],
+											"variable": [
+												{
+													"key": "userId",
+													"value": "ad minim",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"status": "Bad Request",
+									"code": 400,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+								},
+								{
+									"name": "Unauthorized",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/user/points/:userId",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"user",
+												"points",
+												":userId"
+											],
+											"variable": [
+												{
+													"key": "userId",
+													"value": "ad minim",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"status": "Unauthorized",
+									"code": 401,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+								},
+								{
+									"name": "Forbidden",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/user/points/:userId",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"user",
+												"points",
+												":userId"
+											],
+											"variable": [
+												{
+													"key": "userId",
+													"value": "ad minim",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"status": "Forbidden",
+									"code": 403,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+								},
+								{
+									"name": "Internal Server Error",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/user/points/:userId",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"user",
+												"points",
+												":userId"
+											],
+											"variable": [
+												{
+													"key": "userId",
+													"value": "ad minim",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"status": "Internal Server Error",
+									"code": 500,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+								}
+							]
+						},
+						{
+							"name": "remove",
+							"request": {
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "*/*"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/user/points/:userId",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"points",
+										":userId"
+									],
+									"variable": [
+										{
+											"key": "userId",
+											"value": "user_0",
+											"description": "(Required) "
+										}
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "OK",
+									"originalRequest": {
+										"method": "DELETE",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/user/points/:userId",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"user",
+												"points",
+												":userId"
+											],
+											"variable": [
+												{
+													"key": "userId",
+													"value": "ad minim",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "*/*"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"data\": \"nulla Duis\"\n}"
+								},
+								{
+									"name": "Bad Request",
+									"originalRequest": {
+										"method": "DELETE",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/user/points/:userId",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"user",
+												"points",
+												":userId"
+											],
+											"variable": [
+												{
+													"key": "userId",
+													"value": "ad minim",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"status": "Bad Request",
+									"code": 400,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+								},
+								{
+									"name": "Unauthorized",
+									"originalRequest": {
+										"method": "DELETE",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/user/points/:userId",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"user",
+												"points",
+												":userId"
+											],
+											"variable": [
+												{
+													"key": "userId",
+													"value": "ad minim",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"status": "Unauthorized",
+									"code": 401,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+								},
+								{
+									"name": "Forbidden",
+									"originalRequest": {
+										"method": "DELETE",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/user/points/:userId",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"user",
+												"points",
+												":userId"
+											],
+											"variable": [
+												{
+													"key": "userId",
+													"value": "ad minim",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"status": "Forbidden",
+									"code": 403,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+								},
+								{
+									"name": "Internal Server Error",
+									"originalRequest": {
+										"method": "DELETE",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/user/points/:userId",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"user",
+												"points",
+												":userId"
+											],
+											"variable": [
+												{
+													"key": "userId",
+													"value": "ad minim",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"status": "Internal Server Error",
+									"code": 500,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "add",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Accept",
+								"value": "*/*"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"amount\": 740281395555,\n  \"userId\": \"user_0\",\n  \"reason\": \"cupidatat\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/user/points",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"user",
+								"points"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "*/*"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"amount\": 74028139,\n  \"userId\": \"fugiat magna qui aliqua Lorem\",\n  \"reason\": \"cupidatat\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/points",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"points"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "*/*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"data\": {\n    \"id\": -21220661,\n    \"userId\": \"do\",\n    \"amount\": 97656970,\n    \"reason\": \"sed ullamco Excepteur\",\n    \"createdAt\": 72162526\n  }\n}"
+						},
+						{
+							"name": "Bad Request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"amount\": 74028139,\n  \"userId\": \"fugiat magna qui aliqua Lorem\",\n  \"reason\": \"cupidatat\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/points",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"points"
+									]
+								}
+							},
+							"status": "Bad Request",
+							"code": 400,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Unauthorized",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"amount\": 74028139,\n  \"userId\": \"fugiat magna qui aliqua Lorem\",\n  \"reason\": \"cupidatat\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/points",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"points"
+									]
+								}
+							},
+							"status": "Unauthorized",
+							"code": 401,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Forbidden",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"amount\": 74028139,\n  \"userId\": \"fugiat magna qui aliqua Lorem\",\n  \"reason\": \"cupidatat\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/points",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"points"
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Internal Server Error",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"amount\": 74028139,\n  \"userId\": \"fugiat magna qui aliqua Lorem\",\n  \"reason\": \"cupidatat\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/points",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"points"
+									]
+								}
+							},
+							"status": "Internal Server Error",
+							"code": 500,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						}
+					]
+				},
+				{
+					"name": "modify Reason",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Accept",
+								"value": "*/*"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"reason\": \"do culpa proident anim voluptate\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/user/points/history/:id",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"user",
+								"points",
+								"history",
+								":id"
+							],
+							"variable": [
+								{
+									"key": "id",
+									"value": "59",
+									"description": "(Required) "
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "*/*"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"reason\": \"do culpa proident anim voluptate\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/points/history/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"points",
+										"history",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "54221034",
+											"description": "(Required) "
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "*/*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"data\": \"nulla Duis\"\n}"
+						},
+						{
+							"name": "Bad Request",
+							"originalRequest": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"reason\": \"do culpa proident anim voluptate\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/points/history/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"points",
+										"history",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "54221034",
+											"description": "(Required) "
+										}
+									]
+								}
+							},
+							"status": "Bad Request",
+							"code": 400,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Unauthorized",
+							"originalRequest": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"reason\": \"do culpa proident anim voluptate\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/points/history/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"points",
+										"history",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "54221034",
+											"description": "(Required) "
+										}
+									]
+								}
+							},
+							"status": "Unauthorized",
+							"code": 401,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Forbidden",
+							"originalRequest": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"reason\": \"do culpa proident anim voluptate\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/points/history/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"points",
+										"history",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "54221034",
+											"description": "(Required) "
+										}
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Internal Server Error",
+							"originalRequest": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"reason\": \"do culpa proident anim voluptate\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/user/points/history/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"points",
+										"history",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "54221034",
+											"description": "(Required) "
+										}
+									]
+								}
+							},
+							"status": "Internal Server Error",
+							"code": 500,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "leaderboard/point",
+			"item": [
+				{
+					"name": "get 1",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "*/*"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/leaderboard/point",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"leaderboard",
+								"point"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "*/*"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/leaderboard/point",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"leaderboard",
+										"point"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "*/*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"data\": [\n    {\n      \"userId\": \"in\",\n      \"score\": 7640182.067994058\n    },\n    {\n      \"userId\": \"sint enim cillum\",\n      \"score\": -20168961.466323584\n    }\n  ]\n}"
+						},
+						{
+							"name": "Bad Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/leaderboard/point",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"leaderboard",
+										"point"
+									]
+								}
+							},
+							"status": "Bad Request",
+							"code": 400,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Unauthorized",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/leaderboard/point",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"leaderboard",
+										"point"
+									]
+								}
+							},
+							"status": "Unauthorized",
+							"code": 401,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Forbidden",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/leaderboard/point",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"leaderboard",
+										"point"
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Internal Server Error",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/leaderboard/point",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"leaderboard",
+										"point"
+									]
+								}
+							},
+							"status": "Internal Server Error",
+							"code": 500,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						}
+					]
+				},
+				{
+					"name": "refresh",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "*/*"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/leaderboard/point/refresh",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"leaderboard",
+								"point",
+								"refresh"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "*/*"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/leaderboard/point/refresh",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"leaderboard",
+										"point",
+										"refresh"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "*/*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"data\": [\n    {\n      \"userId\": \"in\",\n      \"score\": 7640182.067994058\n    },\n    {\n      \"userId\": \"sint enim cillum\",\n      \"score\": -20168961.466323584\n    }\n  ]\n}"
+						},
+						{
+							"name": "Bad Request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/leaderboard/point/refresh",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"leaderboard",
+										"point",
+										"refresh"
+									]
+								}
+							},
+							"status": "Bad Request",
+							"code": 400,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Unauthorized",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/leaderboard/point/refresh",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"leaderboard",
+										"point",
+										"refresh"
+									]
+								}
+							},
+							"status": "Unauthorized",
+							"code": 401,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Forbidden",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/leaderboard/point/refresh",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"leaderboard",
+										"point",
+										"refresh"
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Internal Server Error",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/leaderboard/point/refresh",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"leaderboard",
+										"point",
+										"refresh"
+									]
+								}
+							},
+							"status": "Internal Server Error",
+							"code": 500,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "actuator",
+			"item": [
+				{
+					"name": "Actuator root web endpoint",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/vnd.spring-boot.actuator.v3+json"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/actuator",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"actuator"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/vnd.spring-boot.actuator.v3+json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/actuator",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"actuator"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/vnd.spring-boot.actuator.v3+json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"cillum_9\": {\n    \"proident6c\": {\n      \"href\": \"laboris pariatur ut\",\n      \"templated\": true\n    }\n  },\n  \"commodo_cc2\": {\n    \"enim__cc\": {\n      \"href\": \"reprehenderit cillum\",\n      \"templated\": false\n    }\n  },\n  \"laborum_1fd\": {\n    \"exercitation_ca0\": {\n      \"href\": \"pariatur Lorem magna\",\n      \"templated\": true\n    },\n    \"veniam76\": {\n      \"href\": \"laboris deserunt velit irure\",\n      \"templated\": true\n    }\n  },\n  \"pariaturb1e\": {\n    \"non_a43\": {\n      \"href\": \"esse magna aliquip\",\n      \"templated\": false\n    },\n    \"ut_73f\": {\n      \"href\": \"id adipisicing\",\n      \"templated\": false\n    }\n  }\n}"
+						},
+						{
+							"name": "Bad Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/actuator",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"actuator"
+									]
+								}
+							},
+							"status": "Bad Request",
+							"code": 400,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Unauthorized",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/actuator",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"actuator"
+									]
+								}
+							},
+							"status": "Unauthorized",
+							"code": 401,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Forbidden",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/actuator",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"actuator"
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Internal Server Error",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/actuator",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"actuator"
+									]
+								}
+							},
+							"status": "Internal Server Error",
+							"code": 500,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						}
+					]
+				},
+				{
+					"name": "Actuator web endpoint 'health'",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/vnd.spring-boot.actuator.v3+json"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/actuator/health",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"actuator",
+								"health"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/vnd.spring-boot.actuator.v3+json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/actuator/health",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"actuator",
+										"health"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/vnd.spring-boot.actuator.v3+json"
+								}
+							],
+							"cookie": [],
+							"body": "{}"
+						},
+						{
+							"name": "Bad Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/actuator/health",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"actuator",
+										"health"
+									]
+								}
+							},
+							"status": "Bad Request",
+							"code": 400,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Unauthorized",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/actuator/health",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"actuator",
+										"health"
+									]
+								}
+							},
+							"status": "Unauthorized",
+							"code": 401,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Forbidden",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/actuator/health",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"actuator",
+										"health"
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						},
+						{
+							"name": "Internal Server Error",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/actuator/health",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"actuator",
+										"health"
+									]
+								}
+							},
+							"status": "Internal Server Error",
+							"code": 500,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"traceId\": \"nisi consequat sed in incididunt\",\n  \"code\": \"aute elit dolore\",\n  \"message\": \"ad reprehenderit\",\n  \"errors\": {\n    \"param1\": \"error message\",\n    \"param2\": \"error message\"\n  }\n}"
+						}
+					]
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:8080",
+			"type": "string"
+		}
+	]
+}
