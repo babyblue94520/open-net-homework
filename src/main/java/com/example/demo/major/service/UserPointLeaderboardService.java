@@ -90,7 +90,7 @@ public class UserPointLeaderboardService {
      */
     public void refresh() {
         PriorityQueue<UserScore> queue = new PriorityQueue<>(
-                Comparator.comparingDouble(UserScore::getScore).reversed());
+                Comparator.comparingDouble(UserScore::getScore));
         var pageable = Pageable.ofSize(1000);
         List<UserPointEntity> result;
 
